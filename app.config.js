@@ -45,7 +45,7 @@ export default ({ config }) => ({
   },
 
   extra: {
-    apiBaseUrl: process.env.API_BASE_URL || "http://13.127.122.25:5001",
+    apiBaseUrl: process.env.API_BASE_URL || "https://mydgwardrobe-backend-1.onrender.com",
     imageBaseUrl: "https://digiwardrobe.s3.ap-south-1.amazonaws.com",
     AUTH0_DOMAIN: "dev-yhb3xssuawesxfyk.us.auth0.com",
     AUTH0_CLIENT_ID: "b6BEiuZ5bJ29sar6FfCfrr35QqnKS4YA",

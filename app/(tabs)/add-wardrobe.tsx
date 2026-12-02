@@ -180,7 +180,7 @@ export default function AddWardrobe() {
     };
     const { theme } = useTheme();
     const colors = theme.colors;
-    const SERVER = api.defaults.baseURL || "http://13.127.122.25:5001";
+   const SERVER = api.defaults.baseURL || "https://mydgwardrobe-backend-1.onrender.com";
     const [images, setImages] = useState<ImageItem[]>([]);
     const [category, setCategory] = useState("");
     const [customCategory, setCustomCategory] = useState("");

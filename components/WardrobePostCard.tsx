@@ -19,8 +19,7 @@ import api from "../api/api";
 import ReportModal from "./ReportModal";
 
 const { width } = Dimensions.get('window');
-const BASE_URL = api.defaults.baseURL || "http://13.127.122.25:5001";
-
+const BASE_URL = api.defaults.baseURL || "https://mydgwardrobe-backend-1.onrender.com";
 interface WardrobeItem {
   _id: string;
   name: string;

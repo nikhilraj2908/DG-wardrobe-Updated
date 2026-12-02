@@ -6,7 +6,7 @@ import { Platform } from "react-native";
 const API_URL =
   Constants.expoConfig?.extra?.apiBaseUrl ||
   process.env.EXPO_PUBLIC_API_URL ||
-  "http://13.127.122.25:5001";
+  "https://mydgwardrobe-backend-1.onrender.com";
 
 const api = axios.create({
   baseURL: API_URL,
